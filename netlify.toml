@@ -1,0 +1,18 @@
+# Publish the repository root as a static site.
+# The no-op command overrides any Netlify UI build command (for example "npm run build")
+# left over from the previous Create React App setup.
+[build]
+  command = "true"
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "DENY"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
