@@ -16,5 +16,6 @@ The previous site sent messages through a Netlify Function and SendGrid. That fu
 ## Files
 
 - `index.html`, `styles.css`: the main page
+- `case-studies.html`: selected work
 - `thanks.html`, `404.html`, `robots.txt`, `sitemap.xml`, `netlify.toml`
 - `assets/`: logo mark and portrait

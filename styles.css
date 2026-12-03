@@ -118,6 +118,16 @@ p{margin:0 0 1em}
 .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .foot p{margin:0}
 
+.studies{display:grid;gap:28px}
+.study{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 36px;box-shadow:0 1px 2px rgba(11,27,58,.05)}
+.study h2{font-size:clamp(1.25rem,2.2vw,1.55rem);margin-bottom:.35em}
+.study h3{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-weight:700;margin:1.35em 0 .4em}
+.study p{margin:0 0 .2em}
+.study ul{margin:.35em 0 .2em;padding-left:1.2em;color:var(--muted)}
+.study li{margin:.35em 0}
+.study .tech-list{padding-left:0;margin-top:.55em}
+.site-header nav a[aria-current="page"]{background:var(--alt)}
+
 @media (max-width:900px){
   .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:32px}
   .portrait{max-width:420px}
@@ -132,5 +142,6 @@ p{margin:0 0 1em}
   .site-header nav li:not(:last-child){display:none}
   .principles{grid-template-columns:1fr}
   .hero{padding:40px 0}
+  .study{padding:24px 20px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
