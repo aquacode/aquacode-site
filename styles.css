@@ -113,6 +113,8 @@ p{margin:0 0 1em}
 .guide .btn{background:var(--sky);border-color:var(--sky);color:var(--navy)}
 .guide .btn:visited{color:var(--navy)}
 .guide .btn:hover{background:var(--guide-btn-hover);border-color:var(--guide-btn-hover);color:var(--navy)}
+.guide .btn-ghost,.guide .btn-ghost:visited{background:transparent;color:var(--band-heading);border-color:var(--sky)}
+.guide .btn-ghost:hover{background:rgba(147,197,253,.15);color:var(--band-heading);border-color:var(--band-heading)}
 
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
 .contact-list{list-style:none;padding:0;margin:1.2em 0}
