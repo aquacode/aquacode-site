@@ -2,7 +2,7 @@
 # This overrides the Netlify UI build command ("npm run build") left over from the
 # previous Create React App setup, and matches its "build" publish directory.
 [build]
-  command = "rm -rf build && mkdir build && cp -R index.html case-studies.html 404.html thanks.html styles.css robots.txt sitemap.xml assets build/"
+  command = "rm -rf build && mkdir build && cp -R index.html case-studies.html 404.html thanks.html styles.css robots.txt sitemap.xml assets downloads build/"
   publish = "build"
 
 [[headers]]
