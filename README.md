@@ -1,6 +1,6 @@
-# AQUACODE website
+# Aquacode website
 
-The public site for [AQUACODE Software](https://www.aquacodesoftware.com): a static site with no build step. Netlify publishes the repository root.
+The public site for [Aquacode Software](https://www.aquacodesoftware.com): a static site with no build step. Netlify publishes the repository root.
 
 ## Preview locally
 
